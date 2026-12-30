@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>תיק הרחפנים של עדי</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Hebrew right-to-left drone portfolio, one short phone-first page: a 3D card with zoom and fault views, a size comparison of a 5 inch quad and a tiny whoop, real photos, three repair write-ups, flight clips and team safety rules.">
+<link rel="preload" href="fonts/karantina-hebrew-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans-hebrew-hebrew-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans-hebrew-hebrew-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=11">
+</head>
+<body>
+
+  <header class="top"><b>עדי</b><nav aria-label="ניווט"><a href="#skills">ידע</a><a href="#broke">תקלות</a><a href="#kit">רחפנים</a><a href="#contact">צרו קשר</a></nav></header>
+<main>
+<section class="hero wrap">
+<h1><span>רחפנים,</span> <span>מהלחמה ועד טיסה.</span></h1>
+<div class="card3d" data-card="main" aria-label="מודל תלת־ממד של הרחפן"><img class="snap" src="img/poster-card.jpg" alt=""><div class="stage" id="stage"><img id="poster" src="img/poster-card.jpg" alt="רחפן 5 אינץ' בתלת־ממד"><div id="labels"></div>
+<div class="status" id="status" role="status">טוען את המודל…</div>
+<div class="zoom"><button type="button" data-z="1" aria-label="הגדלה">+</button><button type="button" data-z="-1" aria-label="הקטנה">−</button><button type="button" data-z="0">איפוס</button></div></div></div>
+<div class="tabs" role="group" aria-label="מה להראות"><button type="button" data-v="intro" aria-pressed="true">הרחפן</button><button type="button" data-v="built" aria-pressed="false">פירוק</button><button type="button" data-v="fail1" aria-pressed="false">וידאו</button><button type="button" data-v="fail2" aria-pressed="false">התהפכות</button><button type="button" data-v="fail3" aria-pressed="false">רעידות</button></div>
+<p class="hint">גוררים את הרחפן כדי לסובב אותו לכל כיוון, ושתי אצבעות מגדילות ומזיזות. לגלילה גוררים לידו. מודל מתמונות, לא סריקה.</p>
+<div data-for="built" hidden><label class="slider">פירוק<input id="explode" type="range" min="0" max="1" step="0.01" value="0"></label><div class="chips" id="chips"></div>
+<div class="info" id="info" aria-live="polite" hidden><h3 id="info-title"></h3><p id="info-simple"></p><p class="small" id="info-tech"></p></div></div>
+<div data-for="fail1" hidden><p class="note">משדר הווידאו (באדום) לא מגיב, למרות שהמתח מגיע אליו.</p></div>
+<div data-for="fail2" hidden><p class="note">מנוע אחד מסתובב הפוך. לוחצים על חשוד כדי לראות איך בודקים אותו.</p><div class="suspects" role="group" aria-label="ארבעה חשודים">
+            <button type="button" data-s="align">כיוון בקר הטיסה</button>
+            <button type="button" data-s="order">סדר המנועים</button>
+            <button type="button" data-s="dir">כיוון הסיבוב</button>
+            <button type="button" data-s="props">כיוון הפרופלורים</button>
+          </div><p class="answer" id="suspect" aria-live="polite">קודם כל: מורידים את כל הפרופלורים לפני שמחברים למחשב.</p></div>
+<div data-for="fail3" hidden><p class="note">בורג זרוע משוחרר ופרופלור עקום: רעידות ומנוע רותח.</p></div>
+<p class="lead">אני מבין איך רחפן עובד, מהמנוע ועד האנטנה: בונה, מלחים, מכייל, מטיס ידנית ומאתר תקלות.</p>
+</section>
+
+<section id="skills" class="wrap"><h2>מה אני יודע</h2><ul class="skills tiles">
+          <li><b>חומרה והלחמה</b><span>הלחמת חוטי מנועים, החלפת משדר וידאו, בידוד.</span></li>
+          <li><b>הגדרות ובקרה</b><span><bdi>Betaflight</bdi> ובקר מנועים: כיוון וסדר מנועים, <bdi>DShot300</bdi> וסינון <bdi>RPM</bdi>.</span></li>
+          <li><b>וידאו ורדיו</b><span>וידאו אנלוגי <bdi>5.8GHz</bdi> (בהפרעות הוא דועך בהדרגה ולא קופא) ורדיו <bdi>ExpressLRS 2.4GHz</bdi> עם טלמטריה.</span></li>
+          <li><b>טיסה</b><span>מטיס מאז 2020. ידנית ב־<bdi>ACRO</bdi> בלי <bdi>GPS</bdi> שמייצב, וגם צילום אוויר.</span></li>
+          <li><b>תוכנות</b><span><bdi>Betaflight</bdi>, <bdi>Mission Planner</bdi> ו־<bdi>QGroundControl</bdi>.</span></li>
+          <li><b>איתור תקלות</b><span>מתסמין לסיבה: בדיקה בעין, תיקון וריחוף בדיקה.</span></li>
+          <li><b>הדרכה ובטיחות</b><span>הקמתי את נבחרת <bdi>AIR-SQUAD</bdi> בבית הספר ולימדתי לטוס בבטיחות.</span></li>
+        </ul></section>
+
+<section id="broke" class="wrap"><h2>איך אני פותר תקלות</h2><p>שלוש תקלות אמיתיות ותיקון שלדה.</p>
+<div class="faults"><article class="fault"><p class="num">תקלה 1 מתוך 3</p><h3>הווידאו נעלם באוויר</h3><dl class="sum"><div><dt>הסיבה</dt><dd>משדר הווידאו הפסיק לעבוד.</dd></div><div><dt>הפתרון</dt><dd>החלפת המשדר.</dd></div></dl><details><summary>איך מצאתי את זה</summary><ol class="flow">
+            <li><b>תסמין</b><p>באמצע טיסה התמונה במשקפיים נעלמה בבת אחת. כיביתי מנועים מיד, כדי שהרחפן ייפול במקום ולא יברח.</p></li>
+            <li><b>חשד</b><p>חוט שהתנתק, רכיב שנשרף, או המשדר עצמו.</p></li>
+            <li><b>בדיקה</b><p>ניתקתי סוללה ובדקתי בעין. אחר כך חיברתי מתח: המתח הגיע למשדר, אבל הנורות נשארו כבויות.</p></li>
+            <li><b>תיקון</b><p>החלפתי את המשדר, הלחמתי ובידדתי מחדש.</p></li>
+            <li><b>מאז</b><p>מוודא שהאנטנה מחוברת לפני שמחברים סוללה.</p></li>
+          </ol></details></article><article class="fault"><p class="num">תקלה 2 מתוך 3</p><h3>הרחפן מתהפך בהמראה</h3><dl class="sum"><div><dt>הסיבה</dt><dd>מנוע אחד הסתובב לכיוון ההפוך, ודחף את הרחפן לרצפה.</dd></div><div><dt>הפתרון</dt><dd>שינוי כיוון בתוכנת ה־<bdi>ESC</bdi>, בלי להלחים מחדש.</dd></div></dl><details><summary>איך מצאתי את זה</summary><ol class="flow">
+            <li><b>תסמין</b><p>הרחפן התהפך ברגע ההמראה. המנוע ההפוך דחף למטה בזמן ששאר הפרופלורים דחפו למעלה, ובקר הטיסה ניסה לתקן.</p></li>
+            <li><b>בדיקת פרופלורים</b><p>קודם בדקתי את כיוון הפרופלורים. הוא היה תקין.</p></li>
+            <li><b>בדיקת בקר הטיסה</b><p>בקר הטיסה פעל כראוי, ולכן נשאר כיוון הסיבוב של אחד המנועים.</p></li>
+            <li><b>בדיקת מנועים</b><p>הסרתי את הפרופלורים, סובבתי בתוכנה את ארבעת המנועים, ומצאתי אחד שמסתובב הפוך.</p></li>
+            <li><b>תיקון</b><p>הפכתי את כיוון המנוע בתוכנה.</p></li>
+          </ol></details></article><article class="fault"><p class="num">תקלה 3 מתוך 3</p><h3>רעידות ומנוע רותח</h3><dl class="sum"><div><dt>הסיבה</dt><dd>בורג זרוע משוחרר ופרופלור עקום.</dd></div><div><dt>הפתרון</dt><dd>חיזוק כל הברגים והחלפת הפרופלור.</dd></div></dl><details><summary>איך מצאתי את זה</summary><ol class="flow">
+            <li><b>תסמין</b><p>באמצע טיסה הרחפן התחיל לרעוד ולזמזם, והתגובה לסטיקים נהייתה לא יציבה. נחתתי מיד.</p></li>
+            <li><b>חשד</b><p>משהו מכני שמעביר רעידות לבקר הטיסה.</p></li>
+            <li><b>בדיקה</b><p>ניתקתי סוללה ובדקתי ביד את חום המנועים: אחד היה חם בהרבה מהאחרים. עברתי על פרופלורים, זרועות, ברגים וגומיות השיכוך.</p></li>
+            <li><b>תיקון</b><p>חיזקתי את כל הברגים. איפה שההברגה נפגעה מעט החלפתי <bdi>M3×14</bdi> ב־<bdi>M3×16</bdi>, החלפתי את הפרופלור, וידאתי שאין חוט שנוגע בבקר הטיסה ועשיתי ריחוף של 15 שניות. המנועים נשארו קרים.</p></li>
+            <li><b>למה זה קרה</b><p>הבורג הרופף גרם לבקר הטיסה לתקן בלי הפסקה, וזה חימם את המנוע.</p></li>
+          </ol></details></article>
+<article class="fault"><p class="num">תיקון שלדה, יולי 2023</p><h3>פגיעה באף ומגן <bdi>TPU</bdi></h3><div class="ba">
+            <figure><img src="img/frame-before.jpg" alt="קצה שלדת הקרבון שנפגע" width="900" height="1200" loading="lazy"><figcaption>לפני: הקרבון פגוע</figcaption></figure>
+            <figure><img src="img/frame-after.jpg" alt="מגן אף מודפס בתכלת על השלדה" width="900" height="1200" loading="lazy"><figcaption>אחרי: מגן אף מודפס</figcaption></figure>
+          </div><p>התאמתי לאף השלדה מגן מודפס, גמיש וסופג מכות.</p></article></div></section>
+
+<section id="kit" class="wrap"><h2>לכל משימה הרחפן שלה</h2>
+<div class="card3d" data-card="cmp" aria-label="השוואת גדלים בתלת־ממד בין הרחפן הגדול לקטן"><img class="snap" src="img/poster-cmp.jpg" alt=""></div>
+<div class="tabs" role="group" aria-label="מה להראות"><button type="button" data-v="both" aria-pressed="true">השוואה</button><button type="button" data-v="big" aria-pressed="false">הגדול</button><button type="button" data-v="small" aria-pressed="false">הקטן</button></div>
+<p class="hint">שני המודלים באותו קנה מידה. גודל ה־5 אינץ' משוער.</p>
+<div data-for="small" hidden><p class="note"><b><bdi>Tiny Whoop</bdi>:</b> <bdi>BetaFPV Air75</bdi>, 75 מ״מ בין מנועים, 21 גרם (33 עם סוללה), מגני פרופלורים, לטיסה בתוך מבנים.</p></div>
+<div data-for="big" hidden><p class="note"><b><bdi>5 אינץ' FPV</bdi>:</b> כ־226 מ״מ, 700 גרם עם סוללה, מהירות ותמרונים בחוץ.</p></div>
+<h3 class="vs-title">4 רחפנים שהטסתי</h3><p class="swipe">התמונות והסרטונים מסודרים לפי רחפן. מחליקים הצידה.</p>
+<article class="drone" id="d-five"><b><bdi>5 אינץ' FPV</bdi></b><span class="facts">700 גרם עם סוללה, 427 בלי</span><p>הרחפן שהרכבתי, ואני מתקן בעצמי. טיסה ידנית ב־<bdi>ACRO</bdi> בלי <bdi>GPS</bdi>: מהירות ותמרונים בחוץ.</p><div class="strip media"><figure>
+          <video src="media/acro-train.mp4" data-poster="img/acro-train.jpg" controls muted playsinline loop preload="none"></video>
+          <figcaption>טיסה ידנית לאורך המסילה</figcaption>
+        </figure><figure>
+            <video src="media/night-flight.mp4" data-poster="img/night-flight.jpg" controls muted playsinline loop preload="none"></video>
+            <figcaption>טיסת לילה ב־<bdi>ACRO</bdi>, מתוך המשקפיים</figcaption>
+          </figure><figure>
+            <video src="media/acro-park.mp4" data-poster="img/acro-park.jpg" controls muted playsinline loop preload="none"></video>
+            <figcaption><bdi>ACRO</bdi> בין הצלליות בפארק</figcaption>
+          </figure><figure><img src="img/fpv-sunset.jpg" alt="שקיעה מתוך המשקפיים עם נתוני טיסה" width="1298" height="896" loading="lazy"><figcaption>שקיעה מתוך המשקפיים, <bdi>ACRO</bdi></figcaption></figure><figure><img src="img/five-top.jpg" alt="רחפן 5 אינץ' במבט מלמעלה" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>הרחפן שבניתי, מלמעלה</figcaption></figure><figure><img src="img/five-solder.jpg" alt="הלחמות המנועים" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>הלחמות חוטי המנועים</figcaption></figure><figure><img src="img/five-open.jpg" alt="בקר הטיסה מהצד" width="900" height="1600" loading="lazy" decoding="async"><figcaption>הצצה לבקר הטיסה</figcaption></figure><figure><img src="img/five-tpu.jpg" alt="מגן אף מודפס" width="900" height="1200" loading="lazy" decoding="async"><figcaption>מגן אף מודפס מ־TPU</figcaption></figure><figure><img src="img/five-tpu-top.jpg" alt="מגן האף המודפס מלמעלה" width="900" height="1200" loading="lazy" decoding="async"><figcaption>מגן האף, מבט מלמעלה</figcaption></figure><figure><img src="img/radio.jpg" alt="שלט RadioMaster TX16S" width="900" height="1111" loading="lazy" decoding="async"><figcaption>עמדת הטיס: <bdi>RadioMaster TX16S</bdi></figcaption></figure></div><p class="note">השלדה הגיעה כחלקי קרבון וברגים. מנועים, בקר טיסה, בקר מנועים, משדר וידאו ומצלמה נקנו, כי אלה חלקים שמיוצרים במפעל. את ההדפסות בתלת־ממד הזמנתי, אין לי מדפסת.</p><details class="spec">
+        <summary>מפרט מלא</summary>
+        <table>
+          <tr><th>שלדה</th><td><bdi>iFlight Nazgul5</bdi></td></tr>
+          <tr><th>מנועים</th><td><bdi>VELOX V2207 V3.0 KV2050</bdi></td></tr>
+          <tr><th>בקר טיסה</th><td><bdi>SpeedyBee F405 V3</bdi></td></tr>
+          <tr><th>בקר מנועים</th><td><bdi>SpeedyBee 4-in-1 ESC</bdi></td></tr>
+          <tr><th>מצלמה</th><td><bdi>Caddx Ratel 2</bdi> (אנלוגית)</td></tr>
+          <tr><th>משדר וידאו</th><td><bdi>Rush Tank II</bdi></td></tr>
+          <tr><th>מקלט</th><td><bdi>ExpressLRS</bdi></td></tr>
+          <tr><th>סוללה</th><td><bdi>GNB</bdi> ו־<bdi>DOGCOM</bdi><br><bdi>6S 1300–1380mAh 150C</bdi></td></tr>
+          <tr><th>משקל</th><td>700 גרם עם סוללה, 427 גרם בלי</td></tr>
+        </table>
+      </details></article>
+<article class="drone" id="d-whoop"><b><bdi>BetaFPV Air75</bdi></b><span class="facts"><bdi>Tiny Whoop</bdi> · 75 מ״מ בין מנועים · 21 גרם (33 עם סוללה)</span><p>קטן ועם מגני פרופלורים: לחללים סגורים וצפופים ולאימון בטוח. טסתי איתו גם בפארק בלילה.</p><div class="strip media"><figure>
+            <video src="media/whoop-night.mp4" data-poster="img/whoop-night.jpg" controls muted playsinline loop preload="none"></video>
+            <figcaption>ה־<bdi>Whoop</bdi> בפארק בלילה, מתוך המשקפיים</figcaption>
+          </figure><figure><video src="media/whoop-beach.mp4" data-poster="img/whoop-beach.jpg" controls muted playsinline loop preload="none"></video><figcaption>ה־<bdi>Whoop</bdi> בים ביום, מתוך המשקפיים</figcaption></figure><figure><img src="img/whoop.jpg" alt="Tiny Whoop" width="900" height="1200" loading="lazy" decoding="async"><figcaption>ה־<bdi>Whoop</bdi> מקרוב</figcaption></figure><figure><img src="img/whoop-board.jpg" alt="הלוח של ה־Whoop" width="900" height="1200" loading="lazy" decoding="async"><figcaption>הלוח מלמטה: <bdi>BETAFPVG473, Betaflight 4.5</bdi></figcaption></figure></div></article>
+<article class="drone" id="d-avata"><b><bdi>DJI Avata 2</bdi></b><span class="facts">377 גרם · צילום <bdi>4K</bdi> מיוצב</span><p>תיעוד וצילום: טיסה מתוך אולם החוצה, וצילום אוויר במדבר.</p><div class="strip media"><figure>
+            <video src="media/avata-hall.mp4" data-poster="img/avata-hall.jpg" controls muted playsinline loop preload="none"></video>
+            <figcaption>מהאולם החוצה דרך הדלת, עם <bdi>DJI Avata 2</bdi></figcaption>
+          </figure><figure>
+            <video src="media/avata-desert.mp4" data-poster="img/avata-poster.jpg" controls muted playsinline loop preload="none"></video>
+            <figcaption>צילום אוויר במדבר עם <bdi>DJI Avata 2</bdi></figcaption>
+          </figure></div></article>
+<article class="drone" id="d-mavic"><b><bdi>DJI Mavic Mini</bdi></b><span class="facts">רחפן צילום קטן</span><p>צילום אוויר וקומפוזיציה: שקיעות, פארקים ומעקב אחרי גולשי סאפ.</p><div class="strip media"><figure><video src="media/mavic-sup.mp4" data-poster="img/mavic-sup.jpg" controls muted playsinline loop preload="none"></video><figcaption>מעקב אחרי גולשי סאפ, <bdi>Mavic Mini</bdi></figcaption></figure><figure><img src="img/mavic-night.jpg" alt="שכונה בשקיעה מהאוויר" width="1400" height="788" loading="lazy"><figcaption>שקיעה, <bdi>Mavic Mini</bdi></figcaption></figure><figure><img src="img/mavic-park.jpg" alt="שבילים מעגליים בפארק ממבט על" width="1400" height="788" loading="lazy"><figcaption>שבילי פארק ממבט על</figcaption></figure><figure><img src="img/mavic-beach.jpg" alt="חוף וגלים מהאוויר" width="1400" height="788" loading="lazy"><figcaption>חוף ביום מעונן</figcaption></figure><figure><img src="img/mavic-road.jpg" alt="שתי מכוניות בדרך ביער" width="1400" height="788" loading="lazy"><figcaption>צילום מעקב בגובה נמוך</figcaption></figure></div></article>
+
+<h3 class="vs-title">מה ההבדל מרחפן צרכני</h3><table class="vs">
+          <tr><th></th><th>רחפן צרכני</th><th><bdi>FPV</bdi> שבניתי</th></tr>
+          <tr><th>שליטה</th><td><bdi>GPS</bdi> ושמירת גובה</td><td>ידנית מלאה</td></tr>
+          <tr><th>בנייה</th><td>מגיע סגור</td><td>הרכבה, הלחמה וכיוונון</td></tr>
+          <tr><th>תיקון</th><td>שולחים למעבדה</td><td>מתקן לבד עם מלחם</td></tr>
+          <tr><th>אופי</th><td>צילום יציב</td><td>מהירות ודיוק</td></tr>
+        </table></section>
+
+<section id="team" class="wrap"><h2>נבחרת <bdi>AIR-SQUAD</bdi></h2><p>ראיתי צורך בצוות רחפנים בבית הספר, אז פניתי למנהל, הוצאתי הצעות מחיר והבאתי אותן למזכירה, ביצעתי את ההזמנה, טיפלתי מול המשרד באישור התשלום ובקבלות, ובחרתי ומיינתי תלמידים שיכולים להתאים לתפקיד.</p><p>לימדתי אותם להכיר את סוגי הרחפנים ומה כל אחד נועד לעשות, לטוס עם <bdi>Motion Controller</bdi>, ולעשות את זה בבטיחות.</p>
+<details class="cert"><summary>אות הפעיל המצטיין המחוזי, תשפ״ו: לצפייה בנימוקים</summary><img src="img/activist-award.jpg" alt="נימוקים לתעודה: אות הפעיל המצטיין המחוזי לעדי חיים לוי, על מנהיגות, התנדבות והקמת צוות הרחפנים" width="1000" height="1457" loading="lazy" decoding="async"></details>
+<details><summary>נהלי הבטיחות שלימדתי</summary><ul class="rules">
+            <li><b>פרופלורים הם סכינים.</b> לא מתקרבים לרחפן פעיל.</li>
+            <li><b>3 מטר מרחק</b> סביב כל רחפן בטיסה.</li>
+            <li><b>אצבע על כפתור העצירה.</b> יש ספק, לוחצים.</li>
+            <li><b>טסים עם משקפיים? יש צופה</b> שרואה את הרחפן בעיניים.</li>
+            <li><b>אחריות אישית.</b> טעות בטיחות מוציאה מהפרויקט.</li>
+          </ul></details><figure><img src="img/award.jpg" alt="שקופית הוקרה מטקס כוכבי אורט: מייסד צוותי האורטקולי והרחפנים ומש״צ מוביל" width="664" height="315" loading="lazy"><figcaption>שקופית ההוקרה מאורט האומנים רמלה</figcaption></figure></section>
+
+<section id="contact" class="band">
+    <div class="wrap">
+      <h2>צרו קשר</h2>
+      <p>אשמח להסביר כל תקלה, כל הלחמה וכל החלטה.</p>
+      <p class="who">עדי חיים לוי</p>
+      <a class="fill" href="tel:+972524217654"><bdi dir="ltr">052-421-7654</bdi></a>
+      <footer>מודלי התלת־ממד נבנו מתמונות של הרחפנים, והמידות שלהם מקורבות.</footer>
+    </div>
+  </section>
+</main>
+
+<script>
+// Video stills load only when their video is near, so the 3D model gets the connection first.
+const seen = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting) { e.target.poster = e.target.dataset.poster; seen.unobserve(e.target); } }), {rootMargin: '600px'});
+document.querySelectorAll('video[data-poster]').forEach(v => seen.observe(v));
+</script>
+<script src="app.js?v=11"></script>
+</body>
+</html>
