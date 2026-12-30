@@ -9,7 +9,7 @@
 <link rel="preload" href="fonts/karantina-hebrew-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-sans-hebrew-hebrew-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-sans-hebrew-hebrew-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=15">
 </head>
 <body>
 
@@ -17,7 +17,7 @@
 <main>
 <section class="hero wrap">
 <h1><span>רחפנים,</span> <span>מהלחמה ועד טיסה.</span></h1>
-<div class="card3d" data-card="main" aria-label="מודל תלת־ממד של הרחפן"><img class="snap" src="img/poster-card.jpg?v=14" alt=""><div class="stage" id="stage"><img id="poster" src="img/poster-card.jpg?v=14" alt="רחפן 5 אינץ' בתלת־ממד"><div id="labels"></div>
+<div class="card3d" data-card="main" aria-label="מודל תלת־ממד של הרחפן"><img class="snap" src="img/poster-card.jpg?v=15" alt=""><div class="stage" id="stage"><img id="poster" src="img/poster-card.jpg?v=15" alt="רחפן 5 אינץ' בתלת־ממד"><div id="labels"></div>
 <div class="status" id="status" role="status">טוען את המודל…</div>
 <div class="zoom"><button type="button" data-z="1" aria-label="הגדלה">+</button><button type="button" data-z="-1" aria-label="הקטנה">−</button><button type="button" data-z="0">איפוס</button></div></div></div>
 <div class="tabs" role="group" aria-label="מה להראות"><button type="button" data-v="intro" aria-pressed="true">הרחפן</button><button type="button" data-v="built" aria-pressed="false">פירוק</button><button type="button" data-v="fail1" aria-pressed="false">וידאו</button><button type="button" data-v="fail2" aria-pressed="false">התהפכות</button><button type="button" data-v="fail3" aria-pressed="false">רעידות</button></div>
@@ -71,7 +71,7 @@
           </div><p>התאמתי לאף השלדה מגן מודפס, גמיש וסופג מכות.</p></article></div></section>
 
 <section id="kit" class="wrap"><h2>לכל משימה הרחפן שלה</h2>
-<div class="card3d" data-card="cmp" aria-label="השוואת גדלים בתלת־ממד בין הרחפן הגדול לקטן"><img class="snap" src="img/poster-cmp.jpg?v=14" alt=""></div>
+<div class="card3d" data-card="cmp" aria-label="השוואת גדלים בתלת־ממד בין הרחפן הגדול לקטן"><img class="snap" src="img/poster-cmp.jpg?v=15" alt=""></div>
 <div class="tabs" role="group" aria-label="מה להראות"><button type="button" data-v="both" aria-pressed="true">השוואה</button><button type="button" data-v="big" aria-pressed="false">הגדול</button><button type="button" data-v="small" aria-pressed="false">הקטן</button></div>
 <p class="hint">שני המודלים באותו קנה מידה. גודל ה־5 אינץ' משוער.</p>
 <div data-for="small" hidden><p class="note"><b><bdi>Tiny Whoop</bdi>:</b> <bdi>BetaFPV Air75</bdi>, 75 מ״מ בין מנועים, 21 גרם (33 עם סוללה), מגני פרופלורים, לטיסה בתוך מבנים.</p></div>
@@ -147,6 +147,6 @@
 const seen = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting) { e.target.poster = e.target.dataset.poster; seen.unobserve(e.target); } }), {rootMargin: '600px'});
 document.querySelectorAll('video[data-poster]').forEach(v => seen.observe(v));
 </script>
-<script src="app.js?v=14"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>
